@@ -1,4 +1,4 @@
-## Hi there 👋
+Com formação em Tecnologia da Informação pela Estácio, minha trajetória profissional recente inclui desenvolver soluções em ASP.NET Core e projetos bancários em C# e .NET CORE MVC 5. Minhas certificações do Google em Design Prompt em Vertex AI, desenvolvimento de aplicativos GenAI com Gemini e Streamlit, e inspeção de documentos ricos com multimodalidade Gemini e Multimodal RAG reforçam minha competência e inovação tecnológica. Minhas habilidades centrais são ASP.NET Core, Node.js e React.js, o que me permite criar aplicações robustas e atuais. Busco aplicar meu conhecimento técnico e minhas competências para solucionar desafios complexos e contribuir para o crescimento da empresa em que estiver atuando.
 
 <!--
 **leandroyanaguihara/leandroyanaguihara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
